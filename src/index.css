@@ -1,0 +1,47 @@
+body{
+  background-color: rgba(177, 75, 75, 0.858);
+}
+
+.container{
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+}
+
+.notes-container{
+  background-color: cyan;
+  width: 800px;
+  height: 500px;
+  border-radius: 20px;
+  text-align: center;
+  padding-top: 30px;
+}
+
+.title{
+  font-size: 48px;
+  color: #FFD700;
+}
+
+.input-field{
+  width: 400px;
+  padding: 12px;
+  margin-right: 10px;
+  outline: none;
+  border: none;
+  border-radius: 10px;
+}
+
+.add-btn{
+  padding: 9px 20px ;
+  font-size: 18px;
+  border: none;
+  background: white;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.strikeThrough{
+  text-decoration: line-through;
+}
+
+
